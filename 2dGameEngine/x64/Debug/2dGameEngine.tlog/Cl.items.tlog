@@ -1,0 +1,10 @@
+D:\2dGameEngine\libs\glm\detail\glm.cpp;D:\2dGameEngine\2dGameEngine\x64\Debug\glm.obj
+D:\2dGameEngine\libs\imgui\imgui.cpp;D:\2dGameEngine\2dGameEngine\x64\Debug\imgui.obj
+D:\2dGameEngine\libs\imgui\imgui_demo.cpp;D:\2dGameEngine\2dGameEngine\x64\Debug\imgui_demo.obj
+D:\2dGameEngine\libs\imgui\imgui_draw.cpp;D:\2dGameEngine\2dGameEngine\x64\Debug\imgui_draw.obj
+D:\2dGameEngine\libs\imgui\imgui_sdl.cpp;D:\2dGameEngine\2dGameEngine\x64\Debug\imgui_sdl.obj
+D:\2dGameEngine\libs\imgui\imgui_widgets.cpp;D:\2dGameEngine\2dGameEngine\x64\Debug\imgui_widgets.obj
+D:\2dGameEngine\src\ECS\ECS.cpp;D:\2dGameEngine\2dGameEngine\x64\Debug\ECS.obj
+D:\2dGameEngine\src\Game\Game.cpp;D:\2dGameEngine\2dGameEngine\x64\Debug\Game.obj
+D:\2dGameEngine\src\Logger\Logger.cpp;D:\2dGameEngine\2dGameEngine\x64\Debug\Logger.obj
+D:\2dGameEngine\src\Main.cpp;D:\2dGameEngine\2dGameEngine\x64\Debug\Main.obj

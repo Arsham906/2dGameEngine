@@ -1,0 +1,48 @@
+﻿  Main.cpp
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_CreateRGBSurfaceFrom referenced in function "void __cdecl ImGuiSDL::Initialize(struct SDL_Renderer *,int,int)" (?Initialize@ImGuiSDL@@YAXPAUSDL_Renderer@@HH@Z)
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_FreeSurface referenced in function "public: __thiscall `anonymous namespace'::Texture::~Texture(void)" (??1Texture@?A0x957ac4d0@@QAE@XZ)
+Game.obj : error LNK2001: unresolved external symbol _SDL_FreeSurface
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_CreateTexture referenced in function "public: struct SDL_Texture * __thiscall `anonymous namespace'::Device::MakeTexture(int,int)" (?MakeTexture@Device@?A0x957ac4d0@@QAEPAUSDL_Texture@@HH@Z)
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_CreateTextureFromSurface referenced in function "void __cdecl ImGuiSDL::Initialize(struct SDL_Renderer *,int,int)" (?Initialize@ImGuiSDL@@YAXPAUSDL_Renderer@@HH@Z)
+Game.obj : error LNK2001: unresolved external symbol _SDL_CreateTextureFromSurface
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_QueryTexture referenced in function "void __cdecl `anonymous namespace'::DrawRectangle(struct A0x957ac4d0::Rect const &,struct SDL_Texture *,struct A0x957ac4d0::Color const &,bool,bool)" (?DrawRectangle@?A0x957ac4d0@@YAXABURect@1@PAUSDL_Texture@@ABUColor@1@_N3@Z)
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_SetTextureColorMod referenced in function "void __cdecl `anonymous namespace'::DrawRectangle(struct A0x957ac4d0::Rect const &,struct SDL_Texture *,int,int,struct A0x957ac4d0::Color const &,bool,bool)" (?DrawRectangle@?A0x957ac4d0@@YAXABURect@1@PAUSDL_Texture@@HHABUColor@1@_N3@Z)
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_SetTextureBlendMode referenced in function "public: struct SDL_Texture * __thiscall `anonymous namespace'::Device::MakeTexture(int,int)" (?MakeTexture@Device@?A0x957ac4d0@@QAEPAUSDL_Texture@@HH@Z)
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_SetRenderTarget referenced in function "void __cdecl ImGuiSDL::Render(struct ImDrawData *)" (?Render@ImGuiSDL@@YAXPAUImDrawData@@@Z)
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_GetRenderTarget referenced in function "void __cdecl ImGuiSDL::Render(struct ImDrawData *)" (?Render@ImGuiSDL@@YAXPAUImDrawData@@@Z)
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_RenderSetClipRect referenced in function "public: void __thiscall `anonymous namespace'::Device::DisableClip(void)" (?DisableClip@Device@?A0x957ac4d0@@QAEXXZ)
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_RenderGetClipRect referenced in function "void __cdecl ImGuiSDL::Render(struct ImDrawData *)" (?Render@ImGuiSDL@@YAXPAUImDrawData@@@Z)
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_RenderIsClipEnabled referenced in function "void __cdecl ImGuiSDL::Render(struct ImDrawData *)" (?Render@ImGuiSDL@@YAXPAUImDrawData@@@Z)
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_SetRenderDrawColor referenced in function "void __cdecl ImGuiSDL::Render(struct ImDrawData *)" (?Render@ImGuiSDL@@YAXPAUImDrawData@@@Z)
+Game.obj : error LNK2001: unresolved external symbol _SDL_SetRenderDrawColor
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_GetRenderDrawColor referenced in function "void __cdecl ImGuiSDL::Render(struct ImDrawData *)" (?Render@ImGuiSDL@@YAXPAUImDrawData@@@Z)
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_SetRenderDrawBlendMode referenced in function "void __cdecl ImGuiSDL::Render(struct ImDrawData *)" (?Render@ImGuiSDL@@YAXPAUImDrawData@@@Z)
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_GetRenderDrawBlendMode referenced in function "void __cdecl ImGuiSDL::Render(struct ImDrawData *)" (?Render@ImGuiSDL@@YAXPAUImDrawData@@@Z)
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_RenderClear referenced in function "public: void __thiscall `anonymous namespace'::Device::UseAsRenderTarget(struct SDL_Texture *)" (?UseAsRenderTarget@Device@?A0x957ac4d0@@QAEXPAUSDL_Texture@@@Z)
+Game.obj : error LNK2001: unresolved external symbol _SDL_RenderClear
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_RenderDrawPoint referenced in function "public: void __thiscall `anonymous namespace'::Device::SetAt(int,int,struct A0x957ac4d0::Color const &)" (?SetAt@Device@?A0x957ac4d0@@QAEXHHABUColor@2@@Z)
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_RenderFillRect referenced in function "void __cdecl `anonymous namespace'::DrawRectangle(struct A0x957ac4d0::Rect const &,struct SDL_Texture *,int,int,struct A0x957ac4d0::Color const &,bool,bool)" (?DrawRectangle@?A0x957ac4d0@@YAXABURect@1@PAUSDL_Texture@@HHABUColor@1@_N3@Z)
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_RenderCopy referenced in function "void __cdecl `anonymous namespace'::DrawCachedTriangle(struct A0x957ac4d0::Device::TriangleCacheItem const &,struct A0x957ac4d0::FixedPointTriangleRenderInfo const &)" (?DrawCachedTriangle@?A0x957ac4d0@@YAXABUTriangleCacheItem@Device@1@ABUFixedPointTriangleRenderInfo@1@@Z)
+Game.obj : error LNK2001: unresolved external symbol _SDL_RenderCopy
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_RenderCopyEx referenced in function "void __cdecl `anonymous namespace'::DrawRectangle(struct A0x957ac4d0::Rect const &,struct SDL_Texture *,int,int,struct A0x957ac4d0::Color const &,bool,bool)" (?DrawRectangle@?A0x957ac4d0@@YAXABURect@1@PAUSDL_Texture@@HHABUColor@1@_N3@Z)
+imgui_sdl.obj : error LNK2019: unresolved external symbol _SDL_DestroyTexture referenced in function "public: __thiscall `anonymous namespace'::Texture::~Texture(void)" (??1Texture@?A0x957ac4d0@@QAE@XZ)
+Game.obj : error LNK2001: unresolved external symbol _SDL_DestroyTexture
+Game.obj : error LNK2019: unresolved external symbol _SDL_GetError referenced in function "public: void __thiscall Game::Initialize(void)" (?Initialize@Game@@QAEXXZ)
+Game.obj : error LNK2019: unresolved external symbol _SDL_CreateWindow referenced in function "public: void __thiscall Game::Initialize(void)" (?Initialize@Game@@QAEXXZ)
+Game.obj : error LNK2019: unresolved external symbol _SDL_SetWindowFullscreen referenced in function "public: void __thiscall Game::Initialize(void)" (?Initialize@Game@@QAEXXZ)
+Game.obj : error LNK2019: unresolved external symbol _SDL_DestroyWindow referenced in function "public: void __thiscall Game::Destroy(void)" (?Destroy@Game@@QAEXXZ)
+Game.obj : error LNK2019: unresolved external symbol _SDL_PollEvent referenced in function "public: void __thiscall Game::ProcessInput(void)" (?ProcessInput@Game@@QAEXXZ)
+Game.obj : error LNK2019: unresolved external symbol _SDL_CreateRenderer referenced in function "public: void __thiscall Game::Initialize(void)" (?Initialize@Game@@QAEXXZ)
+Game.obj : error LNK2019: unresolved external symbol _SDL_RenderPresent referenced in function "public: void __thiscall Game::Render(void)" (?Render@Game@@QAEXXZ)
+Game.obj : error LNK2019: unresolved external symbol _SDL_DestroyRenderer referenced in function "public: void __thiscall Game::Destroy(void)" (?Destroy@Game@@QAEXXZ)
+Game.obj : error LNK2019: unresolved external symbol _SDL_GetTicks referenced in function "public: void __thiscall Game::Update(void)" (?Update@Game@@QAEXXZ)
+Game.obj : error LNK2019: unresolved external symbol _SDL_Delay referenced in function "public: void __thiscall Game::Update(void)" (?Update@Game@@QAEXXZ)
+Game.obj : error LNK2019: unresolved external symbol _SDL_Init referenced in function "public: void __thiscall Game::Initialize(void)" (?Initialize@Game@@QAEXXZ)
+Game.obj : error LNK2019: unresolved external symbol _SDL_Quit referenced in function "public: void __thiscall Game::Destroy(void)" (?Destroy@Game@@QAEXXZ)
+Game.obj : error LNK2019: unresolved external symbol _IMG_Load referenced in function "public: void __thiscall Game::Render(void)" (?Render@Game@@QAEXXZ)
+C:\SDL2\lib\x64\SDL2main.lib : warning LNK4272: library machine type 'x64' conflicts with target machine type 'x86'
+C:\SDL2\lib\x64\SDL2.lib : warning LNK4272: library machine type 'x64' conflicts with target machine type 'x86'
+C:\SDL2\lib\x64\SDL2_image.lib : warning LNK4272: library machine type 'x64' conflicts with target machine type 'x86'
+C:\SDL2\lib\x64\SDL2_mixer.lib : warning LNK4272: library machine type 'x64' conflicts with target machine type 'x86'
+D:\2dGameEngine\libs\lua\liblua53.a : warning LNK4272: library machine type 'x64' conflicts with target machine type 'x86'
+D:\2dGameEngine\Debug\2dGameEngine.exe : fatal error LNK1120: 35 unresolved externals
